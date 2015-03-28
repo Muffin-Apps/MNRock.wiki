@@ -1,1 +1,1 @@
-Welcome to the MNRock wiki!
+Welcome to the MNRock wiki! Peña == rock muahahahahahaha
